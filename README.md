@@ -3,7 +3,7 @@
 ### Featured
 
 <p align="left">
-<a href="https://swissknife-255658612265.us-west2.run.app/"><img src="https://img.shields.io/badge/SWISS_KNIFE-EXPLORE_→-1C1C1C?style=for-the-badge&labelColor=000000&logo=googlecloud&logoColor=white" alt="Swiss Knife"/></a>
+<a href="https://swissknife.ai.studio/"><img src="https://img.shields.io/badge/SWISS_KNIFE-EXPLORE_→-1C1C1C?style=for-the-badge&labelColor=000000&logo=googlecloud&logoColor=white" alt="Swiss Knife"/></a>
 <a href="https://football-clubs-worldwide.vercel.app/"><img src="https://img.shields.io/badge/FOOTBALL_CLUBS_WORLDWIDE-EXPLORE_→-1C1C1C?style=for-the-badge&labelColor=000000&logo=vercel&logoColor=white" alt="Football Clubs Worldwide"/></a>
 <a href="https://tactical-watch.onrender.com/"><img src="https://img.shields.io/badge/TACTICAL_WATCH-EXPLORE_→-1C1C1C?style=for-the-badge&labelColor=000000&logo=render&logoColor=white" alt="Tactical Watch"/></a>
 <a href="https://space-simulator-xklw.onrender.com/"><img src="https://img.shields.io/badge/SPACE_SIMULATOR-LAUNCH_→-1C1C1C?style=for-the-badge&labelColor=000000&logo=render&logoColor=white" alt="Space Simulator"/></a>
