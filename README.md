@@ -3,7 +3,7 @@
 ### 🛠️ Tools & Utilities
 
 <p align="left">
-<a href="https://rhodrum.ai.studio"><img src="https://img.shields.io/badge/RHODRUM-EXPLORE_→-1C1C1C?style=for-the-badge&labelColor=000000&logo=googlecloud&logoColor=white" alt="Rhodrum"/></a>
+<a href="https://rhodrum-tools.ai.studio"><img src="https://img.shields.io/badge/RHODRUM-TOOLS-EXPLORE_→-1C1C1C?style=for-the-badge&labelColor=000000&logo=googlecloud&logoColor=white" alt="Rhodrum"/></a>
 <a href="https://tactical-watch.onrender.com/"><img src="https://img.shields.io/badge/TACTICAL_WATCH-EXPLORE_→-1C1C1C?style=for-the-badge&labelColor=000000&logo=render&logoColor=white" alt="Tactical Watch"/></a>
 </p>
 
